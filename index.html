@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VOIDWEAR // Neural Fashion Collective</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,100..900;1,100..900&family=IBM+Plex+Mono:wght@300;400;500;700&family=Orbitron:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Loading Screen -->
+  <div id="loading-screen">
+    <div class="loader-content">
+      <div class="loader-glitch" data-text="VOIDWEAR">VOIDWEAR</div>
+      <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+      <div class="loader-status">INITIALIZING NEURAL INTERFACE...</div>
+    </div>
+  </div>
+
+  <!-- Matrix Rain Canvas -->
+  <canvas id="matrix-rain"></canvas>
+
+  <!-- Particle Canvas -->
+  <canvas id="particles"></canvas>
+
+  <!-- Circuit Lattice Background -->
+  <div class="circuit-lattice"></div>
+
+  <!-- Neon Grid Overlay -->
+  <div class="neon-grid-overlay"></div>
+
+  <!-- Scanline Overlay -->
+  <div class="scanline-overlay"></div>
+
+  <!-- Navigation HUD -->
+  <nav class="hud-nav" id="hud-nav">
+    <div class="hud-border-top"></div>
+    <div class="hud-logo">
+      <span class="hud-logo-bracket">[</span>
+      <span class="hud-logo-text" data-text="VOIDWEAR">VOIDWEAR</span>
+      <span class="hud-logo-bracket">]</span>
+    </div>
+    <ul class="hud-menu">
+      <li class="hud-item" data-index="01">
+        <span class="hud-number">01</span>
+        <span class="hud-label" data-text="COLLECTIONS">COLLECTIONS</span>
+        <span class="hud-line"></span>
+      </li>
+      <li class="hud-item" data-index="02">
+        <span class="hud-number">02</span>
+        <span class="hud-label" data-text="LOOKBOOK">LOOKBOOK</span>
+        <span class="hud-line"></span>
+      </li>
+      <li class="hud-item" data-index="03">
+        <span class="hud-number">03</span>
+        <span class="hud-label" data-text="MANIFESTO">MANIFESTO</span>
+        <span class="hud-line"></span>
+      </li>
+      <li class="hud-item" data-index="04">
+        <span class="hud-number">04</span>
+        <span class="hud-label" data-text="NEURAL SHOP">NEURAL SHOP</span>
+        <span class="hud-line"></span>
+      </li>
+      <li class="hud-item" data-index="05">
+        <span class="hud-number">05</span>
+        <span class="hud-label" data-text="CONTACT">CONTACT</span>
+        <span class="hud-line"></span>
+      </li>
+    </ul>
+    <div class="hud-border-bottom"></div>
+    <div class="hud-status">
+      <span class="hud-status-dot"></span>
+      <span class="hud-status-text">SYS.ONLINE</span>
+    </div>
+  </nav>
+
+  <!-- Mobile Nav Toggle -->
+  <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+    <span></span><span></span><span></span>
+  </button>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-content">
+      <div class="hero-title-wrapper">
+        <h1 class="hero-title glitch-text" data-text="FUTURE IS WEARABLE">
+          <span class="hero-title-overflow">FUTURE</span>
+          <span class="hero-title-main">IS WEARABLE</span>
+        </h1>
+        <div class="hero-subtitle">
+          <span class="hero-sub-line">SEASON_09 :: DIGITAL VOID COLLECTION</span>
+          <span class="hero-sub-line blink">▌NEURAL LINK ACTIVE</span>
+        </div>
+      </div>
+      <div class="hero-image-block">
+        <div class="hero-image-frame holographic">
+          <div class="image-cyber-filter">
+            <div class="hero-img-placeholder">
+              <div class="placeholder-grid">
+                <span></span><span></span><span></span><span></span>
+                <span></span><span></span><span></span><span></span>
+                <span></span><span></span><span></span><span></span>
+              </div>
+              <div class="placeholder-text">IMG://001</div>
+            </div>
+          </div>
+          <div class="image-scanlines"></div>
+          <div class="image-glitch-overlay"></div>
+          <div class="chromatic-aberration"></div>
+        </div>
+        <div class="hero-image-caption">
+          <span class="caption-code">NR-2089-Ω</span>
+          <span class="caption-divider">|</span>
+          <span class="caption-text">PHANTOM JACKET v2.1</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <span class="scroll-text">SCROLL.EXE</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- Collections Grid Section -->
+  <section class="collections" id="collections">
+    <div class="section-header">
+      <span class="section-number">01</span>
+      <h2 class="section-title glitch-text" data-text="COLLECTIONS">COLLECTIONS</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="collections-grid">
+      <div class="collection-card card-large holographic" data-depth="0.3">
+        <div class="image-cyber-filter">
+          <div class="card-img-placeholder">
+            <div class="placeholder-grid">
+              <span></span><span></span><span></span><span></span>
+              <span></span><span></span><span></span><span></span>
+            </div>
+            <div class="placeholder-text">COL://001</div>
+          </div>
+        </div>
+        <div class="image-scanlines"></div>
+        <div class="chromatic-aberration"></div>
+        <div class="card-overlay">
+          <span class="card-tag">NEW_RELEASE</span>
+          <h3 class="card-title">DIGITAL VOID</h3>
+          <p class="card-desc">Neural-woven textiles that respond to biometric signals. 12 pieces.</p>
+        </div>
+      </div>
+      <div class="collection-card card-tall holographic" data-depth="0.5">
+        <div class="image-cyber-filter">
+          <div class="card-img-placeholder">
+            <div class="placeholder-grid">
+              <span></span><span></span><span></span><span></span>
+              <span></span><span></span><span></span><span></span>
+            </div>
+            <div class="placeholder-text">COL://002</div>
+          </div>
+        </div>
+        <div class="image-scanlines"></div>
+        <div class="chromatic-aberration"></div>
+        <div class="card-overlay">
+          <span class="card-tag">LIMITED</span>
+          <h3 class="card-title">CHROME ECHO</h3>
+          <p class="card-desc">Reflective polymer shells. After-dark architecture.</p>
+        </div>
+      </div>
+      <div class="collection-card holographic" data-depth="0.2">
+        <div class="image-cyber-filter">
+          <div class="card-img-placeholder">
+            <div class="placeholder-grid">
+              <span></span><span></span><span></span><span></span>
+              <span></span><span></span><span></span><span></span>
+            </div>
+            <div class="placeholder-text">COL://003</div>
+          </div>
+        </div>
+        <div class="image-scanlines"></div>
+        <div class="chromatic-aberration"></div>
+        <div class="card-overlay">
+          <span class="card-tag">ARCHIVE</span>
+          <h3 class="card-title">SIGNAL LOSS</h3>
+          <p class="card-desc">Deconstructed silhouettes from Season_07.</p>
+        </div>
+      </div>
+      <div class="collection-card holographic" data-depth="0.4">
+        <div class="image-cyber-filter">
+          <div class="card-img-placeholder">
+            <div class="placeholder-grid">
+              <span></span><span></span><span></span><span></span>
+              <span></span><span></span><span></span><span></span>
+            </div>
+            <div class="placeholder-text">COL://004</div>
+          </div>
+        </div>
+        <div class="image-scanlines"></div>
+        <div class="chromatic-aberration"></div>
+        <div class="card-overlay">
+          <span class="card-tag">PRE-ORDER</span>
+          <h3 class="card-title">NEON DEBRIS</h3>
+          <p class="card-desc">Upcycled e-waste armor. Launching 2089.Q2.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lookbook Section -->
+  <section class="lookbook" id="lookbook">
+    <div class="section-header">
+      <span class="section-number">02</span>
+      <h2 class="section-title glitch-text" data-text="LOOKBOOK">LOOKBOOK</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="lookbook-grid">
+      <div class="lookbook-item lb-wide holographic" data-depth="0.3">
+        <div class="image-cyber-filter">
+          <div class="lb-img-placeholder">
+            <div class="placeholder-grid">
+              <span></span><span></span><span></span><span></span>
+              <span></span><span></span><span></span><span></span>
+              <span></span><span></span><span></span><span></span>
+            </div>
+            <div class="placeholder-text">LB://001</div>
+          </div>
+        </div>
+        <div class="image-scanlines"></div>
+        <div class="image-glitch-overlay"></div>
+        <div class="chromatic-aberration"></div>
+        <div class="lb-meta">
+          <span class="lb-id">LOOK_01</span>
+          <span class="lb-desc">Phantom Jacket × Signal Pants</span>
+        </div>
+      </div>
+      <div class="lookbook-item lb-tall holographic" data-depth="0.6">
+        <div class="image-cyber-filter">
+          <div class="lb-img-placeholder">
+            <div class="placeholder-grid">
+              <span></span><span></span><span></span><span></span>
+              <span></span><span></span><span></span><span></span>
+              <span></span><span></span><span></span><span></span>
+            </div>
+            <div class="placeholder-text">LB://002</div>
+          </div>
+        </div>
+        <div class="image-scanlines"></div>
+        <div class="chromatic-aberration"></div>
+        <div class="lb-meta">
+          <span class="lb-id">LOOK_02</span>
+          <span class="lb-desc">Void Drape × Chrome Harness</span>
+        </div>
+      </div>
+      <div class="lookbook-item holographic" data-depth="0.4">
+        <div class="image-cyber-filter">
+          <div class="lb-img-placeholder">
+            <div class="placeholder-grid">
+              <span></span><span></span><span></span><span></span>
+              <span></span><span></span><span></span><span></span>
+            </div>
+            <div class="placeholder-text">LB://003</div>
+          </div>
+        </div>
+        <div class="image-scanlines"></div>
+        <div class="chromatic-aberration"></div>
+        <div class="lb-meta">
+          <span class="lb-id">LOOK_03</span>
+          <span class="lb-desc">Neon Mesh × Data Belt</span>
+        </div>
+      </div>
+      <div class="lookbook-item holographic" data-depth="0.2">
+        <div class="image-cyber-filter">
+          <div class="lb-img-placeholder">
+            <div class="placeholder-grid">
+              <span></span><span></span><span></span><span></span>
+              <span></span><span></span><span></span><span></span>
+            </div>
+            <div class="placeholder-text">LB://004</div>
+          </div>
+        </div>
+        <div class="image-scanlines"></div>
+        <div class="chromatic-aberration"></div>
+        <div class="lb-meta">
+          <span class="lb-id">LOOK_04</span>
+          <span class="lb-desc">E-Waste Armor × Glitch Boots</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Manifesto Section -->
+  <section class="manifesto" id="manifesto">
+    <div class="section-header">
+      <span class="section-number">03</span>
+      <h2 class="section-title glitch-text" data-text="MANIFESTO">MANIFESTO</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="manifesto-content">
+      <div class="manifesto-text-block">
+        <p class="manifesto-lead typewriter">"We don't design clothes. We compile wearable protocols for the post-human body."</p>
+        <div class="manifesto-body">
+          <p>VOIDWEAR exists at the intersection of textile engineering and neural architecture. Each garment is a node in a distributed network of self-expression — a firmware update for the skin.</p>
+          <p>In the ruins of fast fashion, we build slow systems. Every stitch is a line of code. Every dye is a data stream. The body is not a canvas — it is a motherboard.</p>
+          <p>We reject the analog. We embrace the signal.</p>
+        </div>
+      </div>
+      <div class="manifesto-data-stream">
+        <div class="data-line">01000110 01010101 01010100</div>
+        <div class="data-line">01010101 01010010 01000101</div>
+        <div class="data-line">00100000 01001001 01010011</div>
+        <div class="data-line">00100000 01010111 01000101</div>
+        <div class="data-line">01000001 01010010 01000001</div>
+        <div class="data-line">01000010 01001100 01000101</div>
+        <div class="data-line blink-slow">▌TRANSMISSION_END</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Neural Shop Preview -->
+  <section class="neural-shop" id="neural-shop">
+    <div class="section-header">
+      <span class="section-number">04</span>
+      <h2 class="section-title glitch-text" data-text="NEURAL SHOP">NEURAL SHOP</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="shop-grid">
+      <div class="shop-item" data-depth="0.3">
+        <div class="shop-item-image holographic">
+          <div class="image-cyber-filter">
+            <div class="shop-img-placeholder">
+              <div class="placeholder-grid">
+                <span></span><span></span><span></span><span></span>
+                <span></span><span></span><span></span><span></span>
+              </div>
+              <div class="placeholder-text">SKU://001</div>
+            </div>
+          </div>
+          <div class="image-scanlines"></div>
+          <div class="chromatic-aberration"></div>
+        </div>
+        <div class="shop-item-info">
+          <span class="shop-item-id">VW-PH-001</span>
+          <h3 class="shop-item-name">PHANTOM JACKET</h3>
+          <span class="shop-item-price">◈ 2,480</span>
+        </div>
+      </div>
+      <div class="shop-item" data-depth="0.5">
+        <div class="shop-item-image holographic">
+          <div class="image-cyber-filter">
+            <div class="shop-img-placeholder">
+              <div class="placeholder-grid">
+                <span></span><span></span><span></span><span></span>
+                <span></span><span></span><span></span><span></span>
+              </div>
+              <div class="placeholder-text">SKU://002</div>
+            </div>
+          </div>
+          <div class="image-scanlines"></div>
+          <div class="chromatic-aberration"></div>
+        </div>
+        <div class="shop-item-info">
+          <span class="shop-item-id">VW-SG-002</span>
+          <h3 class="shop-item-name">SIGNAL PANTS</h3>
+          <span class="shop-item-price">◈ 1,120</span>
+        </div>
+      </div>
+      <div class="shop-item" data-depth="0.2">
+        <div class="shop-item-image holographic">
+          <div class="image-cyber-filter">
+            <div class="shop-img-placeholder">
+              <div class="placeholder-grid">
+                <span></span><span></span><span></span><span></span>
+                <span></span><span></span><span></span><span></span>
+              </div>
+              <div class="placeholder-text">SKU://003</div>
+            </div>
+          </div>
+          <div class="image-scanlines"></div>
+          <div class="chromatic-aberration"></div>
+        </div>
+        <div class="shop-item-info">
+          <span class="shop-item-id">VW-VD-003</span>
+          <h3 class="shop-item-name">VOID DRAPE</h3>
+          <span class="shop-item-price">◈ 3,200</span>
+        </div>
+      </div>
+      <div class="shop-item" data-depth="0.4">
+        <div class="shop-item-image holographic">
+          <div class="image-cyber-filter">
+            <div class="shop-img-placeholder">
+              <div class="placeholder-grid">
+                <span></span><span></span><span></span><span></span>
+                <span></span><span></span><span></span><span></span>
+              </div>
+              <div class="placeholder-text">SKU://004</div>
+            </div>
+          </div>
+          <div class="image-scanlines"></div>
+          <div class="chromatic-aberration"></div>
+        </div>
+        <div class="shop-item-info">
+          <span class="shop-item-id">VW-CH-004</span>
+          <h3 class="shop-item-name">CHROME HARNESS</h3>
+          <span class="shop-item-price">◈ 890</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer / Digital Colophon -->
+  <footer class="digital-colophon" id="contact">
+    <div class="colophon-binary-stream" id="binary-stream"></div>
+    <div class="colophon-content">
+      <div class="colophon-left">
+        <div class="colophon-logo">
+          <span class="hud-logo-bracket">[</span>
+          <span class="colophon-logo-text" data-text="VOIDWEAR">VOIDWEAR</span>
+          <span class="hud-logo-bracket">]</span>
+        </div>
+        <div class="colophon-registry">
+          <div class="registry-line">NEURAL_REGISTRY: NR-2089-Ω</div>
+          <div class="registry-line">PROTOCOL: VW-DARK-7.2.1</div>
+          <div class="registry-line">UPLINK: <span class="blink-slow">ACTIVE</span></div>
+        </div>
+      </div>
+      <div class="colophon-center">
+        <div class="colophon-links">
+          <a href="#" class="colophon-link">TERMS_OF_SERVICE.exe</a>
+          <a href="#" class="colophon-link">PRIVACY_PROTOCOL.cfg</a>
+          <a href="#" class="colophon-link">NEURAL_ETHICS.pdf</a>
+          <a href="#" class="colophon-link">RETURN_POLICY.dat</a>
+        </div>
+      </div>
+      <div class="colophon-right">
+        <div class="colophon-coordinates">
+          <div class="coord-line">LAT: 35.6762° N</div>
+          <div class="coord-line">LON: 139.6503° E</div>
+          <div class="coord-line">SECTOR: NEO-TOKYO_09</div>
+        </div>
+        <div class="colophon-timestamp" id="colophon-time"></div>
+      </div>
+    </div>
+    <div class="colophon-bottom-bar">
+      <span>© 2089 VOIDWEAR NEURAL FASHION COLLECTIVE</span>
+      <span class="colophon-hash" id="colophon-hash"></span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
